@@ -1,17 +1,18 @@
 {
-  "name": "chemplant-studio-mcp",
-  "version": "1.0.0",
-  "description": "Remote Model Context Protocol (MCP) server for ChemPlant Studio — chemical process simulation (MESH distillation, flowsheets, IAPWS-IF97 steam, API 520/526 PSV sizing).",
-  "homepage": "https://chemplantstudio.com",
-  "documentation": "https://chemplantstudio.com/llms.txt",
-  "transport": {
-    "type": "streamable-http",
-    "url": "https://chemplantstudio.com/mcp"
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.chemplantstudio/chemplant-studio",
+  "title": "ChemPlant Studio",
+  "description": "Chemical process simulation: MESH distillation, flowsheets, IAPWS-IF97 steam, API 520 PSV.",
+  "websiteUrl": "https://chemplantstudio.com",
+  "repository": {
+    "url": "https://github.com/kairen7683-cyber/chemplant-studio-mcp",
+    "source": "github"
   },
-  "tools": [
-    "steam_properties",
-    "solve_distillation",
-    "solve_flowsheet",
-    "size_psv_api520"
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chemplantstudio.com/mcp"
+    }
   ]
 }
