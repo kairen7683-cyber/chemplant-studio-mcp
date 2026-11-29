@@ -1,0 +1,17 @@
+{
+  "name": "chemplant-studio-mcp",
+  "version": "1.0.0",
+  "description": "Remote Model Context Protocol (MCP) server for ChemPlant Studio — chemical process simulation (MESH distillation, flowsheets, IAPWS-IF97 steam, API 520/526 PSV sizing).",
+  "homepage": "https://chemplantstudio.com",
+  "documentation": "https://chemplantstudio.com/llms.txt",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://chemplantstudio.com/mcp"
+  },
+  "tools": [
+    "steam_properties",
+    "solve_distillation",
+    "solve_flowsheet",
+    "size_psv_api520"
+  ]
+}
