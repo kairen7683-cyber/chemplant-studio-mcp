@@ -46,9 +46,9 @@ Add this to your `mcp_config.json` / `claude_desktop_config.json`:
 | Tier | Access | Daily Quota |
 |---|---|---|
 | **Component & Model Search** (`list_components`) | No login needed | **FREE · Unlimited** |
-| **Anonymous AI Free Trial** | No login / no API key | **3 simulation runs/day** (`solve_distillation`, `solve_flowsheet`, `size_psv_api520`) + **10 steam lookups/day** (`steam_properties`) per IP *(resets `00:00 UTC`)* |
-| **Browser Web Simulator** | Free at [chemplantstudio.com/flowsheet-simulator](https://chemplantstudio.com/flowsheet-simulator/) | Visual drag-and-drop PFD, full H&MB stream tables, equipment design & `.xlsx` datasheets — zero install |
-| **Credit Pack & Pro Plan** *(Launching Soon)* | API key via [chemplantstudio.com](https://chemplantstudio.com) | **Credit Pack ($9 = 300 credits)** for pay-as-you-go AI/Excel/API calls · **Pro ($19/mo)** for unlimited calculations |
+| **Anonymous AI Free Trial** | No login / no API key | **2 simulation/sizing runs/day** (`solve_distillation`, `solve_flowsheet`, `size_psv_api520`, `size_pipe_dp`, `size_pump`, `size_compressor`) + **5 steam lookups/day** (`steam_properties`) per IP *(resets `00:00 UTC`)* |
+| **Browser Web Simulator** | Free at [chemplantstudio.com/flowsheet-simulator](https://chemplantstudio.com/flowsheet-simulator/) | Visual drag-and-drop PFD & full H&MB stream tables — zero install, identical solver accuracy |
+| **Credit Pack & Pro Plan** | API key via [chemplantstudio.com](https://chemplantstudio.com) | **Credit Pack ($9 = 150 credits: 1 for steam/VLE, 3 for sizing/sim)** · **Pro ($19/mo · $190/yr)** for 3,000/mo fair-use + official `.xlsx` datasheets |
 
 - **Remote MCP Endpoint**: `https://chemplantstudio.com/mcp`
 - **Transport**: Streamable HTTP (JSON-RPC 2.0, MCP `2025-03-26`)
@@ -62,13 +62,13 @@ Add this to your `mcp_config.json` / `claude_desktop_config.json`:
 | Tool Name | Free Trial Quota | Description |
 |---|---|---|
 | `list_components` | **FREE · Unlimited** | Search all supported chemical components (exact keys, formulas, MW, boiling points) and thermodynamic models (`PR`, `SRK`, `NRTL`, `UNIQUAC`, `UNIFAC`, `STEAM_IF97`, `IDEAL`). Call this first to verify component keys. |
-| `steam_properties` | **10 / day** *(free trial)* | Exact IAPWS-IF97 water & steam properties (`h`, `s`, `rho`, `Cp`, `tSat`, `pSat`, `phase`) validated against NIST IAPWS-95 |
-| `size_pipe_dp` | **3 / day** *(shared trial · 1 credit)* | Line sizing & pipe pressure drop (Darcy-Weisbach / Churchill, Crane TP-410 fittings, ASME B36.10M, erosion velocity, 2-phase flow regime) |
-| `size_pump` | **3 / day** *(shared trial · 1 credit)* | API 610 centrifugal pump sizing (TDH, suction/discharge friction, NPSHa cavitation margin, HI viscosity correction, shaft & motor kW) |
-| `size_compressor` | **3 / day** *(shared trial · 2 credits)* | API 617/618 single- & multi-stage real-gas compressor sizing (polytropic head, Z-factor, stage discharge T, shaft/motor kW, intercooler duty) |
-| `size_psv_api520` | **3 / day** *(shared trial · 1 credit)* | Official API 520 Part I/II & API 526 Pressure Safety Valve sizing (required area mm² + standard D–T letter orifice) |
-| `solve_distillation` | **3 / day** *(shared trial · 2 credits)* | Rigorous multistage MESH distillation column solver (`PR`, `SRK`, `NRTL`, `UNIQUAC`, `UNIFAC`, `IDEAL`) |
-| `solve_flowsheet` | **3 / day** *(shared trial · 2 credits)* | Steady-state multi-unit chemical process flowsheet solver (Pump, Compressor, Turbine, HEX, Flash/3-Phase LLE Decanter, Valve, Mixer, Splitter, Reactor, Evaporator) with recycle convergence |
+| `steam_properties` | **5 / day** *(free · 1 credit)* | Exact IAPWS-IF97 water & steam properties (`h`, `s`, `rho`, `Cp`, `tSat`, `pSat`, `phase`) validated against NIST IAPWS-95 |
+| `size_pipe_dp` | **2 / day** *(shared · 3 credits)* | Line sizing & pipe pressure drop (Darcy-Weisbach / Churchill, Crane TP-410 fittings, ASME B36.10M, erosion velocity, 2-phase flow regime) |
+| `size_pump` | **2 / day** *(shared · 3 credits)* | API 610 centrifugal pump sizing (TDH, suction/discharge friction, NPSHa cavitation margin, HI viscosity correction, shaft & motor kW) |
+| `size_compressor` | **2 / day** *(shared · 3 credits)* | API 617/618 single- & multi-stage real-gas compressor sizing (polytropic head, Z-factor, stage discharge T, shaft/motor kW, intercooler duty) |
+| `size_psv_api520` | **2 / day** *(shared · 3 credits)* | Official API 520 Part I/II & API 526 Pressure Safety Valve sizing (required area mm² + standard D–T letter orifice) |
+| `solve_distillation` | **2 / day** *(shared · 3 credits)* | Rigorous multistage MESH distillation column solver (`PR`, `SRK`, `NRTL`, `UNIQUAC`, `UNIFAC`, `IDEAL`) |
+| `solve_flowsheet` | **2 / day** *(shared · 3 credits)* | Steady-state multi-unit chemical process flowsheet solver (Pump, Compressor, Turbine, HEX, Flash/3-Phase LLE Decanter, Valve, Mixer, Splitter, Reactor, Evaporator) with recycle convergence |
 
 ### Example `curl` Test (Works Without Any Key)
 
