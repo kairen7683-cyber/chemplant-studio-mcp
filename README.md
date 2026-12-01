@@ -57,15 +57,18 @@ Add this to your `mcp_config.json` / `claude_desktop_config.json`:
 
 ---
 
-## Available MCP Tools
+## Available MCP Tools (8 Tools)
 
 | Tool Name | Free Trial Quota | Description |
 |---|---|---|
 | `list_components` | **FREE · Unlimited** | Search all supported chemical components (exact keys, formulas, MW, boiling points) and thermodynamic models (`PR`, `SRK`, `NRTL`, `UNIQUAC`, `UNIFAC`, `STEAM_IF97`, `IDEAL`). Call this first to verify component keys. |
 | `steam_properties` | **10 / day** *(free trial)* | Exact IAPWS-IF97 water & steam properties (`h`, `s`, `rho`, `Cp`, `tSat`, `pSat`, `phase`) validated against NIST IAPWS-95 |
-| `solve_distillation` | **3 / day** *(shared sim trial)* | Rigorous multistage MESH distillation column solver (`PR`, `SRK`, `NRTL`, `UNIQUAC`, `UNIFAC`, `IDEAL`) |
-| `solve_flowsheet` | **3 / day** *(shared sim trial)* | Steady-state multi-unit chemical process flowsheet solver (Pump, Compressor, Turbine, HEX, Flash/3-Phase LLE Decanter, Valve, Mixer, Splitter, Reactor, Evaporator) with recycle convergence |
-| `size_psv_api520` | **3 / day** *(shared sim trial)* | Official API 520 Part I/II & API 526 Pressure Safety Valve sizing (required area mm² + standard D–T letter orifice) |
+| `size_pipe_dp` | **3 / day** *(shared trial · 1 credit)* | Line sizing & pipe pressure drop (Darcy-Weisbach / Churchill, Crane TP-410 fittings, ASME B36.10M, erosion velocity, 2-phase flow regime) |
+| `size_pump` | **3 / day** *(shared trial · 1 credit)* | API 610 centrifugal pump sizing (TDH, suction/discharge friction, NPSHa cavitation margin, HI viscosity correction, shaft & motor kW) |
+| `size_compressor` | **3 / day** *(shared trial · 2 credits)* | API 617/618 single- & multi-stage real-gas compressor sizing (polytropic head, Z-factor, stage discharge T, shaft/motor kW, intercooler duty) |
+| `size_psv_api520` | **3 / day** *(shared trial · 1 credit)* | Official API 520 Part I/II & API 526 Pressure Safety Valve sizing (required area mm² + standard D–T letter orifice) |
+| `solve_distillation` | **3 / day** *(shared trial · 2 credits)* | Rigorous multistage MESH distillation column solver (`PR`, `SRK`, `NRTL`, `UNIQUAC`, `UNIFAC`, `IDEAL`) |
+| `solve_flowsheet` | **3 / day** *(shared trial · 2 credits)* | Steady-state multi-unit chemical process flowsheet solver (Pump, Compressor, Turbine, HEX, Flash/3-Phase LLE Decanter, Valve, Mixer, Splitter, Reactor, Evaporator) with recycle convergence |
 
 ### Example `curl` Test (Works Without Any Key)
 
